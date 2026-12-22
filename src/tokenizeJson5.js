@@ -117,7 +117,7 @@ export const tokenizeLine = (line, lineState) => {
   let state = lineState.state
   let __r = 0
   const tokens = []
-  const stack = lineState.stack
+  const stack = [...lineState.stack]
   state
   while (index < line.length) {
     if (__r++ > 100_000_000_000) {
